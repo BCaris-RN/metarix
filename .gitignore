@@ -190,3 +190,6 @@ local_logs/
 *.sqlite3
 *.log
 runtime_user_config.json
+
+# Local secrets and settings
+**/.claude/settings.local.json
